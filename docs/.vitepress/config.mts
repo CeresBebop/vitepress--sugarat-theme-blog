@@ -17,6 +17,12 @@ export default defineConfig({
   lastUpdated: true,
   cleanUrls: true,
 
+  // 代码块：行号 + 一键复制（VitePress 原生），亮/暗模式分别使用 Shiki 内置主题
+  markdown: {
+    lineNumbers: true,
+    theme: { light: 'github-light', dark: 'github-dark' },
+  },
+
   // 基础 OpenGraph / Meta；页面级 og:title 可由各文章 frontmatter 覆盖
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: `${base}favicon.svg` }],
