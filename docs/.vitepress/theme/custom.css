@@ -1,0 +1,36 @@
+/*
+ * 中文阅读体验微调
+ * 这里使用的变量名已核对：
+ *   - @sugarat/theme/dist/styles/index.css（主题自定义变量）
+ *   - vitepress vars.css / base.css（--vp-* 变量）
+ * 不使用未经验证的变量名。
+ */
+:root {
+  /* 中文无衬线回退字体栈 */
+  --vp-font-family-base: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  /* 卡片圆角与阴影（主题原生变量） */
+  --el-border-radius-base: 12px;
+  --el-border-radius-small: 8px;
+  --box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  --box-shadow-hover: 0 8px 30px rgba(0, 0, 0, 0.12);
+
+  /* 略宽的内容区，适配中文长文 */
+  --vp-layout-max-width: 1280px;
+}
+
+html.dark {
+  --box-shadow: 0 4px 20px rgba(0, 0, 0, 0.32);
+  --box-shadow-hover: 0 8px 30px rgba(0, 0, 0, 0.48);
+}
+
+/* 正文行高（用选择器而非自造变量） */
+.vp-doc,
+.vp-doc p {
+  line-height: 1.85;
+}
+
+/* 代码块细节 */
+.vp-doc div[class*='language-'] code {
+  line-height: 1.6;
+}
